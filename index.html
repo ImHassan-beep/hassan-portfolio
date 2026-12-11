@@ -61,12 +61,22 @@
 .contact-location p{font-size:13px;line-height:1.8;margin:8px 0 0}
 .contact-location a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:600px){.contact-location{grid-template-columns:1fr;gap:14px}}
+
+.hero{grid-template-columns:minmax(0,1.2fr) minmax(190px,.48fr) minmax(150px,.42fr);gap:38px;align-items:center}
+.hero-portrait,.profile-portrait{margin:0}
+.hero-portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;filter:saturate(.88)}
+.hero-portrait figcaption,.profile-portrait figcaption{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.intro-grid{grid-template-columns:minmax(150px,.42fr) minmax(0,1.1fr) minmax(0,.8fr);gap:32px;align-items:start}
+.profile-portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;filter:saturate(.88)}
+.profile-copy p:first-child{margin-top:0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:24px}.hero-portrait{max-width:260px}.intro-grid{grid-template-columns:1fr;gap:24px}.profile-portrait{max-width:210px}}
+
 </style></head>
 <body><div class="shell">
 <header class="masthead"><strong>Muhammad Hassan</strong><nav aria-label="Main navigation" class="nav"><a href="#approach">Approach</a><a href="#expertise">Expertise</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
 <main>
 <section class="hero">
-<div>
+<div class="hero-copy">
 <div class="kicker">Muhammad Hassan · Digital Marketing &amp; Automation Specialist</div>
 <h1>Go-to-market thinking.<br/><em>Measurable growth.</em></h1>
 <p class="intro">I help consumer and e-commerce businesses take products to market, build sales channels and turn paid-media investment into measurable commercial outcomes. My work spans campaign execution, market research, e-commerce operations, reporting and CRM automation.</p>
@@ -75,12 +85,14 @@
 <a class="btn secondary" href="mailto:hassanumer26@gmail.com?subject=Marketing%20Opportunity">Get in touch ↗</a>
 </div>
 </div>
+<figure class="hero-portrait"><img src="assets/profile.webp" alt="Portrait of Muhammad Hassan" loading="eager"/><figcaption>Muhammad Hassan</figcaption></figure>
 <aside class="hero-aside"><strong>Portfolio / 2026</strong>Go-to-market · E-commerce · Paid media · Automation<br/><br/>Rawalpindi, Pakistan<br/>Open to international opportunities.</aside>
 </section>
 <section class="section" id="approach">
 <div class="section-head"><div class="section-no">01 / PROFILE</div><div><h2>From market entry to measurable performance.</h2><p class="lead">A commercially focused marketer combining go-to-market planning, channel development and hands-on digital campaign management.</p></div></div>
 <div class="intro-grid">
-<div><p>Go-to-market and growth marketer with 4+ years of experience supporting consumer and e-commerce offerings in Pakistan and the US. Experienced in developing sales channels, researching markets and suppliers, and managing Meta, TikTok, Google and Amazon campaigns.</p><p>I bring together channel strategy and campaign execution with revenue-focused reporting, funnel planning and CRM automation using GoHighLevel. I also collaborate with sales, content and supply teams to connect marketing activity with business operations.</p></div>
+<figure class="profile-portrait"><img src="assets/profile.webp" alt="Portrait of Muhammad Hassan" loading="eager"/><figcaption>Based in Rawalpindi, Pakistan</figcaption></figure>
+<div class="profile-copy"><p>Go-to-market and growth marketer with 4+ years of experience supporting consumer and e-commerce offerings in Pakistan and the US. Experienced in developing sales channels, researching markets and suppliers, and managing Meta, TikTok, Google and Amazon campaigns.</p><p>I bring together channel strategy and campaign execution with revenue-focused reporting, funnel planning and CRM automation using GoHighLevel. I also collaborate with sales, content and supply teams to connect marketing activity with business operations.</p></div>
 <div class="metrics-grid">
 <div class="metric"><strong>3</strong><span>New sales channels launched</span></div>
 <div class="metric"><strong>$120K+</strong><span>Ad spend managed</span></div>
